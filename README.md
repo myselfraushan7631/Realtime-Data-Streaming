@@ -9,9 +9,6 @@ Subsequently, **Apache Spark** is utilized to conduct data processing tasks, fol
 
 The entire pipeline is encapsulated within **Docker** containers, affording a streamlined and portable deployment mechanism. 
 
-## System Architecture
-![System Architecture](https://github.com/NitinDatta8/realtime-data-streaming/blob/main/Data%20engineering%20architecture.png)
-
 ## Technologies
 - **Data Source**:  `randomuser.me` API is used to generate random user data for the pipeline.
 - **Apache Airflow**: Helps with orchestrating the pipeline and storing fetched data in a PostgreSQL database.
@@ -28,10 +25,6 @@ The entire pipeline is encapsulated within **Docker** containers, affording a st
 - Employing data processing techniques powered by Apache Spark for efficient and scalable data transformation and analysis.
 - Utilizing data storage solutions with PostgreSQL and Cassandra to securely store and manage structured and unstructured data, respectively.
 - Containerizing the entire data engineering infrastructure with Docker to ensure portability and ease of deployment across various environments.
-
-## Acknowledgements
-I would like to thank [Yusuf Ganiyu](https://www.linkedin.com/in/yusuf-ganiyu-b90140107/) for this amazing project. 
-
 
 Please follow the tutorial here to build this data engineering pipeline yourself.
 [YouTube Video Tutorial](https://www.youtube.com/watch?v=GqAcTrqKcrY)
